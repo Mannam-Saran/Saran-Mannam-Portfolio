@@ -1,15 +1,26 @@
 .nav-bar {
   font-family: Arial, sans-serif;
-  margin: 50px auto;
   display: flex;
-  justify-content: center;
+  justify-content: space-between;
+  align-items: center;
   gap: 15px;
   background: #ffffff;
   padding: 10px 20px;
   border-radius: 50px;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
-  width: fit-content;
-  align-items: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  width: 80%;
+  max-width: 900px;
+  
+  position: fixed;
+  top: 20px;             
+  left: 50%;             
+  transform: translateX(-50%);
+  z-index: 1000;
+}
+
+.nav-links {
+  display: flex;
+  gap: 15px;
 }
 
 .nav-bar .nav-button {
@@ -28,7 +39,6 @@
 }
 
 .nav-bar .dark-mode-toggle {
-  margin-left: 550px;
   padding: 8px 15px;
   border: none;
   border-radius: 20px;
@@ -39,5 +49,5 @@
 }
 
 .nav-bar .dark-mode-toggle:hover {
-  background: #555;
+  background: #555555b3;
 }
