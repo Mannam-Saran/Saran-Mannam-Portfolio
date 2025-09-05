@@ -1,6 +1,6 @@
 .education {
   width: 90%;
-  margin: 120px auto;
+  margin: 10px auto;
   padding: 20px;
   font-family: Arial, sans-serif;
 }
@@ -11,23 +11,41 @@
   margin-bottom: 40px;
   color: #000000;
   text-align: left;
+  position: relative;
+}
+
+/* Animated underline for heading */
+.education h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: #007acc;
+  margin-top: 8px;
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+
+.education h2:hover::after {
+  width: 120px;
 }
 
 .edu-row {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background: #fff;
+  background: linear-gradient(135deg, #ffffff, #f9f9f9);
   padding: 20px 25px;
   margin-bottom: 20px;
   border-radius: 12px;
   box-shadow: 0 4px 12px rgba(0,0,0,0.08);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.5s ease;
 }
 
 .edu-row:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+  transform: translateY(-6px) scale(1.01);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  background: linear-gradient(135deg, #f0f8ff, #ffffff);
 }
 
 .edu-left {

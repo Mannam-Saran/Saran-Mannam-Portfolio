@@ -10,21 +10,23 @@
   <link rel="stylesheet" href="contact.css">
   <link rel="stylesheet" href="education.css">
   <link rel="stylesheet" href="projects.css">
-</head>
+  <link rel="stylesheet" href="about.css"> 
+  <link rel="stylesheet" href="skills.css"> 
+  <link rel="stylesheet" href="experience.css"> 
 </head>
 <body>
   <nav>
     <div class="nav-bar">
-      <button class="nav-button">About</button>
-      <button class="nav-button">Education</button>
-      <button class="nav-button">Experience</button>
-      <button class="nav-button">Projects</button>
-      <button class="nav-button">Other</button>
+      <a href="#about" class="nav-button">About</a>
+      <a href="#education" class="nav-button">Education</a>
+      <a href="#experience" class="nav-button">Experience</a>
+      <a href="#projects" class="nav-button">Projects</a>
+      <a href="#other" class="nav-button">Other</a>
       <button class="dark-mode-toggle">Dark Mode</button>
     </div>
   </nav>
 
-   <header>
+  <header>
     <section class="title" aria-labelledby="site-title">
       <h1 id="site-title">Saran Mannam</h1>
       <p class="subtitle">Software Engineer</p>
@@ -33,32 +35,45 @@
     </section>
   </header>
 
-<main>
-  <section class="education" id="education" aria-labelledby="education-title">
-    <h2 id="education-title">Education</h2>
+  <main>
+    <!-- ✅ About Section -->
+    <section class="about" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About</h2>
+      <p>
+        I’m a software engineer specializing in scalable data systems, workflow automation, and cloud-based solutions. 
+        I have experience designing and optimizing data pipelines, managing cloud migrations, and building workflow automations 
+        that reduce manual effort while improving reliability and performance.
+      </p>
+      <p>
+        In addition to professional work, I’ve developed projects ranging from recommendation engines to interactive dashboards, 
+        with a focus on transforming complex data into actionable insights. Currently, I’m expanding into AI-driven systems, aiming 
+        to create adaptive software that is both dependable and impactful.
+      </p>
+    </section>
 
-    <div class="edu-row">
-      <div class="edu-left">
-        <strong>Master of Computer Science</strong>, Illinois Institute of Technology
+    <!-- Education Section -->
+    <section class="education" id="education" aria-labelledby="education-title">
+      <h2 id="education-title">Education</h2>
+
+      <div class="edu-row">
+        <div class="edu-left">
+          <strong>Master of Computer Science</strong>, Illinois Institute of Technology
+        </div>
+        <div class="edu-right">
+          August 2023 – May 2025
+        </div>
       </div>
-      <div class="edu-right">
-        August 2023 – May 2025
+
+      <div class="edu-row">
+        <div class="edu-left">
+          <strong>B. Tech in Computer Science and Engineering</strong>, B. V. Raju Institute of Technology
+        </div>
+        <div class="edu-right">
+          June 2018 – May 2022
+        </div>
       </div>
-    </div>
-
-    <div class="edu-row">
-      <div class="edu-left">
-        <strong>B. Tech in Computer Science and Engineering</strong>, B. V. Raju Institute of Technology
-      </div>
-      <div class="edu-right">
-        June 2018 – May 2022
-      </div>
-    </div>
-  </section>
-</main>
-
-
-
+    </section>
+  </main>
 
   <footer>
     <section class="contact" aria-labelledby="contact-title">
@@ -70,7 +85,5 @@
       </div>
     </section>
   </footer>
-
-
 </body>
 </html>
