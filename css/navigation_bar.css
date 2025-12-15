@@ -24,7 +24,7 @@
   gap: 15px;
 }
 
-/* ✅ Fix: Reset anchor styles */
+/* Fix: Reset anchor styles */
 .nav-bar .nav-button {
   display: inline-block;
   padding: 8px 20px;
